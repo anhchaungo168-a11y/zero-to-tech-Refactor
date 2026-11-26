@@ -1,0 +1,8 @@
+# Windows 下载标记（NTFS ADS 在 ext4 上会变成同名文件）
+*:Zone.Identifier
+*Zone.Identifier*
+
+# 系统与编辑器杂项
+.DS_Store
+Thumbs.db
+*.swp
