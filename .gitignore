@@ -1,11 +1,19 @@
-# Windows 下载标记（NTFS ADS 在 ext4 上会变成同名文件）
-*:Zone.Identifier
-*Zone.Identifier*
+# dependencies
+node_modules/
 
-# 系统与编辑器杂项
+# next.js
+.next/
+out/
+
+# production
+build/
+dist/
+
+# editor
+.vscode/*
+!.vscode/extensions.json
+
+# misc
 .DS_Store
-Thumbs.db
-*.swp
-node_modules
-.vscode
-dist
+*.log
+.env*
