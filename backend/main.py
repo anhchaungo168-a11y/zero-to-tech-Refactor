@@ -3,7 +3,7 @@ from pydantic import BaseModel
 from fastapi.middleware.cors import CORSMiddleware
 from pypinyin import lazy_pinyin, Style
 from snownlp import SnowNLP
-from stroge import init_db, save_record, get_history
+from storage import init_db, save_record, get_history
 from datetime import datetime, timezone
 import uuid
 import os
